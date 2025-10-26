@@ -1,0 +1,11 @@
+# Serie de Fibonacci (hasta 10)
+>>> [cite_start]a, b = 0, 1 [cite: 229, 308]
+>>> [cite_start]while b < 10: [cite: 230, 309]
+[cite_start]...     print(b) [cite: 231, 310]
+[cite_start]...     a, b = b, a + b [cite: 232, 312]
+
+# Serie de Fibonacci (hasta 10)
+>>> [cite_start]a, b = 0, 1 [cite: 229, 308]
+>>> [cite_start]while b < 10: [cite: 230, 309]
+[cite_start]...     print(b) [cite: 231, 310]
+[cite_start]...     a, b = b, a + b [cite: 232, 312]

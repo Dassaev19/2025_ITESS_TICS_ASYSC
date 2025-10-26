@@ -1,0 +1,47 @@
+# [cite_start]Archivo: fibo.py [cite: 804]
+# [cite_start]Módulo de números Fibonacci [cite: 805]
+
+[cite_start]def fib(n): [cite: 806]
+    [cite_start]"""Escribe la serie de Fibonacci hasta n.""" [cite: 807]
+    [cite_start]a, b = 0, 1 [cite: 808]
+    [cite_start]while a < n: [cite: 809]
+        [cite_start]print(a, end=' ') [cite: 810]
+        [cite_start]a, b = b, a + b [cite: 811]
+    [cite_start]print() [cite: 812]
+
+[cite_start]def fib2(n): [cite: 813]
+    [cite_start]"""Devuelve una lista con la serie de Fibonacci hasta n.""" [cite: 814]
+    [cite_start]resultado = [] [cite: 815]
+    [cite_start]a, b = 0, 1 [cite: 820]
+    [cite_start]while a < n: [cite: 822]
+        [cite_start]resultado.append(a) [cite: 816]
+        [cite_start]a, b = b, a + b [cite: 817]
+    [cite_start]return resultado [cite: 826]
+
+# [cite_start]Este bloque solo se ejecuta si corres "python fibo.py 50" [cite: 830]
+[cite_start]if __name__ == "__main__": [cite: 831, 839]
+    [cite_start]import sys [cite: 832]
+    [cite_start]if len(sys.argv) > 1: [cite: 833]
+        [cite_start]fib(int(sys.argv[1])) [cite: 834]
+    [cite_start]else: [cite: 835]
+        [cite_start]print("Por favor, proporciona un número como argumento.") [cite: 838]
+        [cite_start]print("Ejemplo: python fibo.py 50") [cite: 838]
+
+# [cite_start]Archivo: Usar_fibo.py [cite: 850]
+
+# [cite_start]Importa el módulo completo [cite: 851]
+[cite_start]import fibo [cite: 851]
+
+[cite_start]print("Usando fibo.fib(1000):") [cite: 852]
+[cite_start]fibo.fib(1000) [cite: 852]
+
+[cite_start]print("\nUsando fibo.fib2(100):") [cite: 853]
+[cite_start]resultado_lista = fibo.fib2(100) [cite: 854, 855]
+[cite_start]print(resultado_lista) [cite: 857]
+
+# [cite_start]También puedes importar solo una función específica [cite: 860]
+[cite_start]from fibo import fib [cite: 860]
+
+[cite_start]print("\nLlamando a la función 'fib' importada directamente:") [cite: 863]
+[cite_start]fib(500) [cite: 864]
+

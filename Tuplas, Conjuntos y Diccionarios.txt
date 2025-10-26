@@ -1,0 +1,28 @@
+>>> [cite_start]t = 12345, 54321, 'hola!' [cite: 729]
+>>> [cite_start]t[0] [cite: 730]
+
+>>> [cite_start]canasta = {'manzana', 'naranja', 'manzana', 'pera'} [cite: 739, 745]
+>>> [cite_start]print(canasta) [cite: 739]
+>>> [cite_start]'naranja' in canasta [cite: 741]
+
+>>> [cite_start]tel = {'jack': 4098, 'sape': 4139} [cite: 749]
+>>> [cite_start]tel['guido'] = 4127 [cite: 750]
+>>> [cite_start]tel['jack'] [cite: 751]
+>>> [cite_start]list(tel.keys()) [cite: 753]
+>>> [cite_start]'guido' in tel [cite: 755]
+
+# Iterar sobre diccionarios con .items()
+>>> [cite_start]caballeros = {'gallahad': 'el puro', 'robin': 'el valiente'} [cite: 764]
+>>> [cite_start]for k, v in caballeros.items(): [cite: 764]
+[cite_start]...     print(k, v) [cite: 765]
+
+# Iterar con índice usando enumerate()
+>>> [cite_start]for i, v in enumerate(['ta', 'te', 'ti']): [cite: 768]
+[cite_start]...     print(i, v) [cite: 768]
+
+# Iterar sobre dos secuencias con zip()
+>>> [cite_start]preguntas = ['nombre', 'objetivo'] [cite: 775]
+>>> [cite_start]respuestas = ['lancelot', 'el santo grial'] [cite: 775]
+>>> [cite_start]for p, r in zip(preguntas, respuestas): [cite: 776]
+[cite_start]...     print(f' ¿Cuál es tu {p}? {r}.') [cite: 777]
+

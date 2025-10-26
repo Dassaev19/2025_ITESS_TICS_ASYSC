@@ -1,0 +1,18 @@
+>>> [cite_start]2+2 [cite: 122, 126]
+>>> [cite_start]50-5*6 [cite: 125, 127]
+>>> (50-5*6)[cite_start]/4 [cite: 129]
+>>> [cite_start]8/5 [cite: 131]
+>>> [cite_start]17/3 [cite: 133]
+>>> [cite_start]17//3 [cite: 135, 137]
+>>> 17 % 3 
+>>> [cite_start]5 ** 2 [cite: 143]
+>>> [cite_start]2 ** 7 [cite: 145]
+
+>>> [cite_start]ancho = 20 [cite: 148, 154]
+>>> [cite_start]largo = 5 * 9 [cite: 149, 155]
+>>> [cite_start]ancho * largo [cite: 150, 156]
+
+>>> [cite_start]impuesto = 12.5/100 [cite: 158]
+>>> [cite_start]precio = 100.50 [cite: 159]
+>>> [cite_start]precio * impuesto [cite: 160]
+>>> [cite_start]round(precio * impuesto, 2) [cite: 162]

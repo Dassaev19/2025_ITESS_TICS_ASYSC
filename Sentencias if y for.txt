@@ -1,0 +1,20 @@
+>>> [cite_start]x = int(input("Ingresa un entero, por favor: ")) [cite: 342]
+>>> [cite_start]if x < 0: [cite: 344]
+[cite_start]...     x = 0 [cite: 345]
+[cite_start]...     print('Negativo cambiado a cero') [cite: 346]
+[cite_start]... elif x == 0: [cite: 347]
+[cite_start]...     print('Cero') [cite: 348]
+[cite_start]... elif x == 1: [cite: 349]
+[cite_start]...     print('Simple') [cite: 351]
+[cite_start]... else: [cite: 352]
+[cite_start]...     print('Más') [cite: 353]
+
+>>> [cite_start]palabras = ['gato', 'ventana', 'defenestrado'] [cite: 365]
+>>> [cite_start]for p in palabras: [cite: 366]
+[cite_start]...     print(p, len(p)) [cite: 368]
+
+>>> [cite_start]for p in palabras[:]: [cite: 379]
+[cite_start]...     if len(p) > 6: [cite: 380]
+[cite_start]...         palabras.insert(0, p) [cite: 382]
+...
+>>> [cite_start]palabras [cite: 381]

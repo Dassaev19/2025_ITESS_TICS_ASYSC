@@ -1,0 +1,29 @@
+>>> [cite_start]for i in range(5): [cite: 399]
+[cite_start]...     print(i) [cite: 399]
+
+# Ejemplos de range() con inicio, fin y paso
+>>> [cite_start]range(5, 10) [cite: 408]
+>>> [cite_start]range(0, 10, 3) [cite: 409]
+>>> [cite_start]range(-10, -100, -30) [cite: 415, 416]
+
+>>> [cite_start]a = ['Mary', 'tenia', 'un', 'corderito'] [cite: 424, 427]
+>>> [cite_start]for i in range(len(a)): [cite: 425]
+[cite_start]...     print(i, a[i]) [cite: 426]
+
+>>> [cite_start]for n in range(2, 10): [cite: 449]
+[cite_start]...     for x in range(2, n): [cite: 450]
+[cite_start]...         if n % x == 0: [cite: 452]
+[cite_start]...             print(n, 'es igual a', x, '*', n//x) [cite: 453]
+[cite_start]...             break [cite: 453]
+[cite_start]...     else: [cite: 451]
+...         # Se ejecuta si el bucle no fue interrumpido
+[cite_start]...         print(n, 'es un numero primo') [cite: 454]
+
+>>> [cite_start]for num in range(2, 10): [cite: 467]
+[cite_start]...     if num % 2 == 0: [cite: 468]
+[cite_start]...         print("Encontré un número par", num) [cite: 469]
+[cite_start]...         continue [cite: 469]
+[cite_start]...     print("Encontré un número", num) [cite: 470]
+
+>>> [cite_start]while True: [cite: 482]
+[cite_start]...     pass  # Espera hasta una interrupción de teclado (Ctrl+C) [cite: 483]

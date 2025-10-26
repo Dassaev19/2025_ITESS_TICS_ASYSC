@@ -1,0 +1,32 @@
+>>> [cite_start]'huevos y pan' [cite: 168]
+>>> [cite_start]'"Si," le dijo' [cite: 170]
+>>> [cite_start]"\"Si,\" le dijo" [cite: 172]
+>>> [cite_start]print("Isn\'t") [cite: 174]
+>>> [cite_start]print(r'c:\algun\nombre') [cite: 178]
+
+>>> print("""\
+Uso: algo [OPTIONS]
+     -h
+     -H nombrehost
+[cite_start]""") [cite: 181, 182, 183, 184, 185, 186]
+
+>>> [cite_start]3 * 'un' + 'ium' [cite: 193]
+>>> [cite_start]'Py' 'thon' [cite: 196]
+>>> [cite_start]prefix = 'Py' [cite: 199]
+>>> [cite_start]prefix + 'thon' [cite: 200]
+>>> texto = ('Pone muchas cadenas dentro de parentesis'
+[cite_start]...          'para que ellas sean unidas') [cite: 203]
+>>> [cite_start]texto [cite: 203]
+
+>>> [cite_start]palabra = 'Python' [cite: 206]
+>>> [cite_start]palabra[0] [cite: 206]
+>>> [cite_start]palabra[5] [cite: 208]
+>>> [cite_start]palabra[-1] [cite: 209]
+>>> [cite_start]palabra[-2] [cite: 210]
+>>> [cite_start]palabra[-6] [cite: 211]
+>>> [cite_start]palabra[0:2] [cite: 213]
+>>> [cite_start]palabra[2:5] [cite: 215]
+>>> [cite_start]palabra[:2] + palabra[2:] [cite: 217]
+>>> [cite_start]palabra[:4] + palabra[4:] [cite: 219]
+>>> [cite_start]s = 'fgdjdlfbfhyrdlfdnfh' [cite: 224]
+>>> [cite_start]len(s) [cite: 225]

@@ -1,0 +1,11 @@
+# Comando con error de sintaxis en el documento
+[cite_start]cd clone https://github.com/Alexlopez/2025_ITESS_TICS_ASYSC_AlexLopez.git [cite: 79]
+
+# Comando correcto para clonar
+[cite_start]git clone https://github.com/Alexlopez/2025_ITESS_TICS_ASYSC_Alexlopez Alex.git [cite: 81]
+
+# Comando para hacer commit
+[cite_start]git commit -m "Inicio del repocitororio y configuracion del mismo" [cite: 90]
+
+# Comando para subir cambios
+[cite_start]git push [cite: 94]

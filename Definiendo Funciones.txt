@@ -1,0 +1,73 @@
+>>> [cite_start]def fib(n): [cite: 511]
+[cite_start]...     """Escribe la serie de Fibonacci hasta n.""" [cite: 512]
+[cite_start]...     a, b = 0, 1 [cite: 513]
+[cite_start]...     while a < n: [cite: 514]
+[cite_start]...         print(a, end=' ') [cite: 515]
+[cite_start]...         a, b = b, a + b [cite: 516, 517]
+[cite_start]...     print() [cite: 518]
+...
+>>> [cite_start]fib(2000) [cite: 519]
+
+>>> [cite_start]f = fib [cite: 524]
+>>> [cite_start]f(100) [cite: 525]
+
+>>> [cite_start]def fib2(n): [cite: 533]
+[cite_start]...     """Devuelve una lista conteniendo la serie de Fibonacci hasta n.""" [cite: 534]
+[cite_start]...     resultado = [] [cite: 534]
+[cite_start]...     a, b = 0, 1 [cite: 535]
+[cite_start]...     while a < n: [cite: 536]
+[cite_start]...         resultado.append(a) [cite: 537]
+[cite_start]...         a, b = b, a + b [cite: 538]
+[cite_start]...     return resultado [cite: 539]
+...
+>>> [cite_start]f100 = fib2(100) [cite: 540]
+>>> [cite_start]f100 [cite: 541]
+
+>>> [cite_start]def pedir_confirmacion(prompt, reintentos=4, queja='Si o no, por favor!'): [cite: 557]
+[cite_start]...     while True: [cite: 558]
+[cite_start]...         ok = input(prompt) [cite: 559]
+[cite_start]...         if ok in ('s', 'S', 'si', 'Si', 'SI'): [cite: 560, 561]
+[cite_start]...             return True [cite: 562]
+[cite_start]...         if ok in ('n', 'no', 'No', 'NO'): [cite: 563]
+[cite_start]...             return False [cite: 564]
+[cite_start]...         reintentos = reintentos - 1 [cite: 565]
+[cite_start]...         if reintentos < 0: [cite: 566]
+[cite_start]...             raise OSError('usuario duro') [cite: 567]
+[cite_start]...         print(queja) [cite: 568]
+
+>>> [cite_start]def f(a, L=[]): [cite: 574]
+[cite_start]...     L.append(a) [cite: 575]
+[cite_start]...     return L [cite: 576]
+...
+>>> [cite_start]print(f(1)) [cite: 577]
+>>> [cite_start]print(f(2)) [cite: 578]
+
+>>> [cite_start]def f(a, L=None): [cite: 582]
+[cite_start]...     if L is None: [cite: 583]
+[cite_start]...         L = [] [cite: 584]
+[cite_start]...     L.append(a) [cite: 585]
+[cite_start]...     return L [cite: 586]
+...
+>>> [cite_start]print(f(1)) [cite: 587]
+>>> [cite_start]print(f(2)) [cite: 589]
+
+>>> [cite_start]def loro(tension, estado='muerto', accion='explotar', tipo='Azul Nordico'): [cite: 598]
+[cite_start]...     print("- Este loro no va a", accion, end=' ') [cite: 599]
+[cite_start]...     print("si le aplicás", tension, "voltios.") [cite: 600]
+[cite_start]...     print("- Gran plumaje tiene el", tipo) [cite: 601]
+[cite_start]...     print("- Está", estado, "!") [cite: 602]
+...
+>>> [cite_start]loro(1000) [cite: 603]
+>>> [cite_start]loro(tension=1000) [cite: 604]
+>>> [cite_start]loro(tension=1000000, accion='VOOOOM') [cite: 605]
+>>> [cite_start]loro(accion='VOOOOM', tension=1000000) [cite: 606]
+
+>>> [cite_start]args = [3, 6] [cite: 611]
+>>> [cite_start]list(range(*args)) [cite: 612]
+
+>>> [cite_start]def hacer_incrementador(n): [cite: 619]
+[cite_start]...     return lambda x: x + n [cite: 620]
+...
+>>> [cite_start]f = hacer_incrementador(42) [cite: 621]
+>>> [cite_start]f(0) [cite: 621]
+>>> [cite_start]f(1) [cite: 623]

@@ -1,0 +1,19 @@
+# Creación e indexación
+>>> [cite_start]cuadrados = [1, 4, 9, 16, 25] [cite: 238]
+>>> [cite_start]cuadrados [cite: 239]
+>>> [cite_start]cuadrados[0] [cite: 246]
+>>> [cite_start]cuadrados[-1] [cite: 248]
+>>> [cite_start]cuadrados[-3:] [cite: 250]
+
+# Concatenación
+>>> [cite_start]cuadrados + [36, 49, 64, 81, 100] [cite: 264]
+
+# Mutabilidad (modificación)
+>>> [cite_start]cubos = [1, 8, 27, 65, 125] [cite: 272]
+>>> [cite_start]cubos[3] = 64 [cite: 273]
+>>> [cite_start]cubos [cite: 274]
+
+# Método .append()
+>>> [cite_start]cubos.append(216) [cite: 289]
+>>> [cite_start]cubos.append(7 ** 3) [cite: 290]
+>>> [cite_start]cubos [cite: 291]

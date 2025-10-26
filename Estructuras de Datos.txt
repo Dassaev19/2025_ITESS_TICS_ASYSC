@@ -1,0 +1,40 @@
+>>> [cite_start]a = [66.25, 333, 333, 1, 1234.5] [cite: 646]
+>>> [cite_start]print(a.count(333)) [cite: 646]
+>>> [cite_start]a.insert(2, -1) [cite: 648]
+>>> [cite_start]a.reverse() [cite: 649]
+>>> [cite_start]a.sort() [cite: 650]
+>>> [cite_start]a.pop() [cite: 651]
+
+>>> [cite_start]stack = [3, 4, 5] [cite: 657]
+>>> [cite_start]stack.append(6) [cite: 658]
+>>> [cite_start]stack.append(7) [cite: 659]
+>>> [cite_start]stack.pop() [cite: 660]
+
+>>> [cite_start]from collections import deque [cite: 668]
+>>> [cite_start]queue = deque(["Eric", "John", "Michael"]) [cite: 669]
+>>> [cite_start]queue.append("Terry") [cite: 670]
+>>> [cite_start]queue.popleft() [cite: 671]
+
+# Forma tradicional
+>>> [cite_start]cuadrados = [] [cite: 677]
+>>> [cite_start]for x in range(10): [cite: 678]
+[cite_start]...     cuadrados.append(x**2) [cite: 679]
+
+# Con comprensión de listas
+>>> [cite_start]cuadrados = [x**2 for x in range(10)] [cite: 680]
+
+# Comprensión con condición
+>>> [cite_start]vec = [-4, -2, 0, 2, 4] [cite: 681]
+>>> [cite_start][x for x in vec if x >= 0] [cite: 682]
+
+>>> matriz = [
+...     [1, 2, 3, 4],
+...     [5, 6, 7, 8],
+...     [9, 10, 11, 12],
+[cite_start]... ] [cite: 691, 692, 693, 694, 697]
+>>> [cite_start][[fila[i] for fila in matriz] for i in range(4)] [cite: 695, 698]
+
+>>> [cite_start]a = [-1, 1, 66.25, 333, 333, 1234.5] [cite: 703]
+>>> [cite_start]del a[0] [cite: 704]
+>>> [cite_start]del a[2:4] [cite: 705]
+>>> [cite_start]del a [cite: 706]
